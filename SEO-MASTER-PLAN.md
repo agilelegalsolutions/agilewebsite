@@ -3,7 +3,7 @@
 **Practice Heritage:** Established 2017 | Led by Advocate Arun Kumar Jha (Delhi High Court & Trade Marks Registry, Dwarka)  
 **Main Chambers:** 2nd Floor, Garg Trade Center (G3S Mall), Sector 11, Rohini, New Delhi 110085  
 **Google Business Profile (GBP):** Agile Legal Solutions - Trademark & Patent Attorney (4.9 ★★★★★ | 48 Google Reviews)  
-**Last Updated:** November 24, 2026
+**Last Updated:** December 2, 2026
 
 ---
 
@@ -77,6 +77,12 @@
 * **New Page 6:** `/trademark-renewal-delhi` (10-year brand renewal under Form TM-R, statutory 6-month surcharge grace period, Section 25(4) restoration proceedings, mandatory O-3 notice defense before Trade Marks Registry Dwarka).
 * **Integration:** Added to `sitemap.xml`, `llms.txt`, `llm.txt`, `CANONICAL_PAGES`, and footer across all 20 files.
 
+### Activity 9: Week 4 Content Publishing
+* **Status:** COMPLETED.
+* **New Page 7:** `/trademark-class-43-delhi` (Restaurants, cafes, cloud kitchens, Zomato/Swiggy copycat protection, FSSAI vs TM distinction, multi-class strategy across Classes 43, 29, 30, 32 & 35, Delhi NCR hospitality hubs).
+* **New Page 8:** `/trademark-assignment-delhi` (Trademark assignment with/without goodwill under Sections 37–45, Form TM-P recordal, Section 42 6-month journal advertisement rule, Assignment Deed stamp duty, Registered User licensing comparison).
+* **Integration:** Added to `sitemap.xml`, `llms.txt`, `llm.txt`, `CANONICAL_PAGES`, and footer across all 22 HTML files.
+
 ---
 
 ## 3. The 6-Week Publishing Calendar (2 Pages / Week)
@@ -96,10 +102,10 @@ To match competitor topical authority and dominate both Google Search and Genera
 │ Week 3 │ 5. /trademark-class-5-delhi      │ Pharmaceuticals & Ayurvedic similarity defense         │ COMPLETED   │
 │        │ 6. /trademark-renewal-delhi      │ 10-year recurring renewal fees & restoration           │             │
 ├────────┼──────────────────────────────────┼────────────────────────────────────────────────────────┼─────────────┤
-│ Week 4 │ 7. /trademark-class-43-delhi     │ Restaurants, cafes & cloud kitchens across Delhi NCR   │ NEXT UP     │
+│ Week 4 │ 7. /trademark-class-43-delhi     │ Restaurants, cafes & cloud kitchens across Delhi NCR   │ COMPLETED   │
 │        │ 8. /trademark-assignment-delhi   │ Brand sales, licensing, mergers & transfers (Form TM-P)│             │
 ├────────┼──────────────────────────────────┼────────────────────────────────────────────────────────┼─────────────┤
-│ Week 5 │ 9. /copyright-registration-delhi │ Logo copyright NOC (Rule 45) & artistic works          │ Planned     │
+│ Week 5 │ 9. /copyright-registration-delhi │ Logo copyright NOC (Rule 45) & artistic works          │ NEXT UP     │
 │        │ 10. /trademark-class-9-delhi     │ Electronics, electrical devices, mobile apps           │             │
 ├────────┼──────────────────────────────────┼────────────────────────────────────────────────────────┼─────────────┤
 │ Week 6 │ 11. /trademark-rectification-delhi│ Removing dead/abandoned marks from the Register       │ Planned     │

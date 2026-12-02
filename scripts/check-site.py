@@ -43,6 +43,8 @@ CANONICAL_PAGES = {
     "trademark-class-42-delhi.html": "/trademark-class-42-delhi",
     "trademark-class-5-delhi.html": "/trademark-class-5-delhi",
     "trademark-renewal-delhi.html": "/trademark-renewal-delhi",
+    "trademark-class-43-delhi.html": "/trademark-class-43-delhi",
+    "trademark-assignment-delhi.html": "/trademark-assignment-delhi",
 }
 
 NOINDEX_PAGES = {
