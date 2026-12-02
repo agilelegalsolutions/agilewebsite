@@ -1657,6 +1657,33 @@ a.navbar-brand.navbar-brand-wrap .navbar-brand-tag {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+.legal-footer .text-muted {
+  color: #94A3B8 !important;
+}
+
+.footer-rating-badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: #CBD5E1;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.footer-rating-badge:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(245, 158, 11, 0.5);
+  color: #FFFFFF;
+}
+
 .footer-grid {
   display: grid;
   grid-template-columns: 1fr;
