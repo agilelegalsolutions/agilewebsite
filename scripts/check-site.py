@@ -5,9 +5,9 @@ Standard Library Only (no external pip dependencies)
 
 Checks:
   1. Internal link points to non-www host
-  2. Internal link href ends with .html (must be clean URL)
+  2. Internal link href ends with .html (must be clean URL) or trailing slash
   3. Canonical link missing or points to wrong host / wrong path / includes .html
-  4. Missing <h1>, or more than one <h1>
+  4. Missing <h1>, more than one <h1>, or skipped heading levels
   5. Missing <title> or <meta name="description">
   6. Title length > 60 chars, description length > 155 chars
   7. Invalid JSON-LD syntax (use json.loads)
@@ -15,6 +15,9 @@ Checks:
   9. sitemap.xml URLs do not match existing HTML files (excluding noindex files)
  10. Any [CONFIRM, [TODO, [Month Year] or similar leftover placeholders
  11. Meta keywords tag present
+ 12. Relative local asset URLs (must start with /)
+ 13. Conflicting hreflang or aggregateRating on noindex pages
+ 14. Missing gtag.js (G-FSZYJT057M) or Bootstrap bundle JS
 """
 
 import sys
@@ -149,6 +152,13 @@ def check_file(filename, failures):
             clean_href = href.split("?")[0].split("#")[0]
             if clean_href.endswith(".html"):
                 failures.append(f"[{basename}] Internal link ends with .html: {href}")
+            if len(clean_href) > 1 and clean_href.endswith("/") and clean_href != "https://www.agiletrademarkfiling.com/":
+                failures.append(f"[{basename}] Internal link has trailing slash: {href}")
+
+    # 12. Local asset paths must be root-relative
+    rel_assets = re.findall(r'(?:href|src)=["\']((?:css|js|images)/[^"\']+|favicon\.svg)["\']', content)
+    if rel_assets:
+        failures.append(f"[{basename}] Relative asset URLs found (must start with /): {rel_assets}")
 
     # 3. Canonical link checks
     if basename in CANONICAL_PAGES:
@@ -163,11 +173,16 @@ def check_file(filename, failures):
         if parser.canonical and ".html" in parser.canonical:
             failures.append(f"[{basename}] Canonical contains .html: {parser.canonical}")
 
-    # 4. Heading <h1> count
+    # 4. Heading <h1> count and hierarchy checks
     if len(parser.h1_tags) == 0:
         failures.append(f"[{basename}] Missing <h1> tag")
     elif len(parser.h1_tags) > 1:
         failures.append(f"[{basename}] Multiple <h1> tags found ({len(parser.h1_tags)}): {parser.h1_tags}")
+
+    heading_levels = [int(x) for x in re.findall(r"<h([1-6])\b", content, re.I)]
+    for prev_h, next_h in zip(heading_levels, heading_levels[1:]):
+        if next_h > prev_h + 1:
+            failures.append(f"[{basename}] Heading level skipped: h{prev_h} -> h{next_h}")
 
     # 5. Missing <title> or <meta name="description">
     # 6. Title length > 60, description length > 155
@@ -235,6 +250,19 @@ def check_file(filename, failures):
     for meta in parser.meta_tags:
         if meta.get("name", "").lower() == "keywords":
             failures.append(f"[{basename}] Meta keywords tag found: {meta}")
+
+    # 13. Noindex pages must not carry hreflang or aggregateRating
+    if basename in NOINDEX_PAGES:
+        if "hreflang=" in content:
+            failures.append(f"[{basename}] noindex page contains hreflang tag")
+        if "aggregateRating" in content:
+            failures.append(f"[{basename}] noindex page contains aggregateRating schema")
+
+    # 14. Ensure gtag.js and bootstrap JS are present on all pages
+    if "G-FSZYJT057M" not in content:
+        failures.append(f"[{basename}] Missing Google tag (G-FSZYJT057M)")
+    if "bootstrap.bundle.min.js" not in content:
+        failures.append(f"[{basename}] Missing Bootstrap bundle JS")
 
 def check_sitemap(sitemap_file, failures):
     if not os.path.exists(sitemap_file):

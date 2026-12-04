@@ -1,33 +1,33 @@
-RewriteEngine On 
+# NOTE: This site currently runs on GitHub Pages (Server: GitHub.com), which ignores .htaccess.
+# To enforce .html -> extensionless 301 redirects and trailing-slash stripping in production,
+# place Cloudflare DNS/Proxy in front of GitHub Pages with Redirect Rules (see SEO-MASTER-PLAN.md).
+# The rules below are maintained cleanly for Apache-compatible hosting portability.
 
-# 301 Permanent Redirect old domain (agileipr.com / www.agileipr.com) to new domain
-RewriteCond %{HTTP_HOST} ^(www\.)?agileipr\.com$ [NC]
-RewriteRule ^(.*)$ https://www.agiletrademarkfiling.com/$1 [R=301,L]
+RewriteEngine On
 
-# --- Canonical Host & HTTPS ---
-# Redirect non-www to www (agiletrademarkfiling.com -> www.agiletrademarkfiling.com)
-RewriteCond %{HTTP_HOST} ^agiletrademarkfiling\.com$ [NC]
-RewriteRule ^(.*)$ https://www.agiletrademarkfiling.com/$1 [R=301,L]
-
-# Force HTTPS
-RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://www.agiletrademarkfiling.com/$1 [R=301,L]
-
-# --- Extensionless URLs & Index Cleanup ---
-# 301 Redirect /index.html or /index to /
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /(index(\.html)?)[\s\?] [NC]
+# 1. Single-hop 301 Redirect /index.html or /index on any host/scheme to canonical root
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /index(\.html)?[\s\?] [NC]
 RewriteRule ^ https://www.agiletrademarkfiling.com/ [R=301,L]
 
-# Strip trailing slash from non-directories (prevents redirect chains and loops)
+# 2. Single-hop 301 Redirect direct .html requests (and legacy hosts) directly to canonical extensionless URL
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ https://www.agiletrademarkfiling.com/%1 [R=301,L]
+
+# 3. Strip trailing slash from non-directories in a single hop to canonical host/HTTPS
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_URI} ^/(.+)/$
 RewriteRule ^ https://www.agiletrademarkfiling.com/%1 [R=301,L]
 
-# 301 Redirect direct requests ending in .html to clean URL (GET only)
-RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
-RewriteRule ^ /%1 [R=301,L]
+# 4. 301 Permanent Redirect legacy domain (agileipr.com / www.agileipr.com) to canonical domain
+RewriteCond %{HTTP_HOST} ^(www\.)?agileipr\.com$ [NC]
+RewriteRule ^(.*)$ https://www.agiletrademarkfiling.com/$1 [R=301,L]
 
-# Internally rewrite clean extensionless URL to .html if the file exists
+# 5. Canonical Host & HTTPS (non-www or HTTP -> https://www.agiletrademarkfiling.com)
+RewriteCond %{HTTP_HOST} ^agiletrademarkfiling\.com$ [NC,OR]
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://www.agiletrademarkfiling.com/$1 [R=301,L]
+
+# 6. Internally rewrite clean extensionless URL to .html if the file exists
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.html -f
 RewriteRule ^([^\.]+)$ $1.html [NC,L]
@@ -61,7 +61,6 @@ RewriteRule ^([^\.]+)$ $1.html [NC,L]
     ExpiresByType application/pdf "access plus 1 month"
     ExpiresByType text/x-javascript "access plus 1 month"
     ExpiresByType application/javascript "access plus 1 month"
-    ExpiresByType application/x-shockwave-flash "access plus 1 month"
     ExpiresByType image/x-icon "access plus 1 year"
     ExpiresDefault "access plus 2 days"
 </IfModule>

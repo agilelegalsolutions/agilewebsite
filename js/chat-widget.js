@@ -188,7 +188,7 @@
     const timeStr = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
     const msgEl = document.createElement('div');
     msgEl.className = `legal-chat-msg ${role === 'user' ? 'user' : 'bot'}`;
-    
+
     msgEl.innerHTML = `
       <div class="legal-chat-bubble">${formatMarkdown(text)}</div>
       <span class="legal-chat-time">${timeStr}</span>
@@ -419,23 +419,13 @@
       });
     }
 
-    // 1. Proactive Teaser Speech Bubble (appears after 3 seconds)
+    // 1. Proactive Teaser Speech Bubble (appears after 4 seconds without blocking viewport)
     setTimeout(() => {
       const hasInteracted = sessionStorage.getItem('agile_ai_opened') || sessionStorage.getItem('agile_ai_teaser_dismissed');
       if (teaser && !isOpen && !hasInteracted) {
         teaser.style.display = 'flex';
       }
-    }, 3000);
-
-    // 2. Intelligent Auto-Open on Desktop (after 5 seconds, once per session)
-    setTimeout(() => {
-      const autoOpened = sessionStorage.getItem('agile_ai_auto_opened');
-      const isDesktop = window.innerWidth >= 992;
-      if (!autoOpened && !isOpen && isDesktop) {
-        sessionStorage.setItem('agile_ai_auto_opened', 'true');
-        toggleChat();
-      }
-    }, 5000);
+    }, 4000);
 
     // Form Submit
     form.addEventListener('submit', (e) => {

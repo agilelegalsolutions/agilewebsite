@@ -3,20 +3,25 @@
 **Practice Heritage:** Established 2017 | Led by Advocate Arun Kumar Jha (Delhi High Court & Trade Marks Registry, Dwarka)  
 **Main Chambers:** 2nd Floor, Garg Trade Center (G3S Mall), Sector 11, Rohini, New Delhi 110085  
 **Google Business Profile (GBP):** Agile Legal Solutions - Trademark & Patent Attorney (4.9 ★★★★★ | 49 Google Reviews)  
-**Last Updated:** December 2, 2026
+**Last Updated:** December 3, 2026
 
 ---
 
 ## 1. Executive Summary & GSC Analysis
 
-### 1.1 The Indexing Diagnosis (Debunking the "Not Indexed" Myth)
-* **GSC Status:** Google **has indexed all primary service pages**.
-* **Discovered – currently not indexed:** **0 pages** (Passed).
-* **The 4 "Not Indexed" Entries:**
-  1. *2 Redirect errors:* Caused by legacy apex `agiletrademarkfiling.com` / `agileipr.com` / `.html` redirect chains.
-  2. *1 Page with redirect:* Normal 301 redirect recorded when Google crawls an old migration URL.
-  3. *1 Alternate page with proper canonical tag:* Google crawled a `.html` or duplicate URL and correctly recognized the canonical tag.
-* **The Real Issue:** A **Ranking & Search Intent Gap**, not an indexing failure. Key pages ranked on Pages 4–8 due to keyword cannibalization, lack of review rich snippets, and a thin 8-page footprint compared to 100+ page competitors.
+### 1.1 The Indexing Diagnosis (Nov 30, 2026 GSC Export & Hosting Audit)
+* **GSC Status (Nov 30, 2026):** `Indexed: 19` | `Not indexed: 15` (`Alternate page with proper canonical tag: 8` [Failed], `Page with redirect: 6` [Failed], `Redirect error: 1` [Failed], `Discovered - currently not indexed: 0` [Passed], `Crawled - currently not indexed: 0`).
+* **Hosting Reality (GitHub Pages vs `.htaccess`):**
+  * DNS (`agilelegalsolutions.github.io`, `185.199.108-111.153`) and live HTTP headers (`Server: GitHub.com`) confirm the site is hosted on **GitHub Pages**, which **ignores `.htaccess` completely**.
+  * Because `.htaccess` is not executed, `/index.html`, `/index`, and `/<slug>.html` return **HTTP 200 OK** with `<link rel="canonical">` pointing to the extensionless URL -> causing the **8 `Alternate page with proper canonical tag` (Validation: Failed)** entries.
+  * Because `CNAME` switched from apex `agiletrademarkfiling.com` to `www.agiletrademarkfiling.com` on Oct 15, 2026, legacy non-www and `http://` URLs return **301** -> causing the **6 `Page with redirect` (Validation: Failed)** entries (expected behavior for non-preferred variants).
+  * Trailing-slash URLs (`/slug/`) return **HTTP 404** on GitHub Pages, and legacy non-www trailing-slash or unreachable `agileipr.com` links trigger **1 `Redirect error`**.
+* **Edge Fix Required (Outside Repo):** Place **Cloudflare Free DNS/Proxy** in front of GitHub Pages with Single Redirect Rules (using Free-plan expressions, no regex needed):
+  1. **Index cleanup (`301` Static):** Filter `http.request.uri.path in {"/index" "/index.html"}` -> Static URL `https://www.agiletrademarkfiling.com/` (`301`).
+  2. **Strip `.html` (`301` Dynamic):** Filter `lower(http.request.uri.path.extension) eq "html"` -> Dynamic expression `concat("https://www.agiletrademarkfiling.com", substring(http.request.uri.path, 0, -5))` (`301`).
+  3. **Strip trailing slash (`301` Dynamic):** Filter `http.request.uri.path ne "/" and ends_with(http.request.uri.path, "/")` -> Dynamic expression `concat("https://www.agiletrademarkfiling.com", substring(http.request.uri.path, 0, -1))` (`301`).
+  4. Do **not** click "Validate Fix" on `Page with redirect` for non-www/HTTP URLs — 301 redirects for legacy variants are permanent and intentional.
+* **The Real Growth Opportunity:** Continue expanding topical depth, E-E-A-T (`ProfilePage` / `Person` / `WebSite` / `SpeakableSpecification`), `llms.txt` + `llms-full.txt` citations, and clean `noindex` separation on utility policy pages.
 
 ---
 
@@ -25,9 +30,9 @@
 ### Activity 1: Google Business Profile & Review Schema Synchronization (Priority #1)
 * **Status:** COMPLETED across all HTML pages.
 * **Technical Implementation:**
-  * Injected `aggregateRating` into `@type: LegalService` (#firm) across the entire site:
+  * Injected `aggregateRating` into `@type: LegalService` (#firm) across all canonical service pages (removed from `noindex` legal policy pages on Dec 3, 2026):
     * `ratingValue: "4.9"`
-    * `reviewCount: "48"`
+    * `reviewCount: "49"`
     * `priceRange: "₹₹"`
     * Exact business name match: `"Agile Legal Solutions - Trademark & Patent Attorney"`
   * Injected visible trust badge in heroes: `★★★★★ 4.9 / 5.0 • 49 Google Reviews` with direct link to Google Maps listing.
