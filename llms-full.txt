@@ -5,7 +5,7 @@
 - **Principal Advocate:** Advocate Arun Kumar Jha (Delhi High Court & Trade Marks Registry, Dwarka, New Delhi)
 - **Canonical Website:** https://www.agiletrademarkfiling.com/
 - **Sitemap:** https://www.agiletrademarkfiling.com/sitemap.xml
-- **Google Business Profile Rating:** 4.9 / 5.0 based on 49 Google Reviews (as of December 2026)
+- **Google Business Profile Rating:** 4.9 / 5.0 based on 51 Google Reviews (as of December 2026)
 - **Registered Chambers:** 2nd Floor, Garg Trade Center (G3S Mall), near Punjab National Bank, Pocket 4, Sector 11, Rohini, New Delhi, Delhi 110085
 - **Branch Chambers:** G-7/216, SF, Sector-16, Rohini, New Delhi - 110085
 - **Direct Contact:** Mobile/WhatsApp +91 98113 43159 | Landline 011-41667327 | Email aruntheadvisor@hotmail.com
@@ -37,6 +37,10 @@
 6. **Trademark Assignment & Transmission (Form TM-P):**
    - Transfers ownership with or without goodwill under Sections 37–45 via an executed Assignment Deed and Form TM-P recordal.
    - Assignment without goodwill requires Registrar directions / Trade Marks Journal advertisement within 6 months under Section 42.
+7. **Copyright Registration & Logo NOC (Form XIV & Form TM-C):**
+   - Official Form XIV government fee (Second Schedule, Copyright Rules 2013): ₹500 per work for literary, dramatic, musical, artistic works, and computer software source code (Section 2(o)); ₹2,000 per work for artistic/literary works used in relation to goods or services (commercial logos and packaging labels).
+   - Section 45(1) Proviso & Rule 70(5): Artistic logos used in trade require a Search Certificate (NOC) from the Registrar of Trade Marks obtained via Form TM-C under Rule 24(3) (₹9,000 e-filing fee).
+   - Mandatory 30-day waiting period under Rule 70(9) from filing Diary Number generation; validity is author's lifetime plus 60 years (60 years for corporate/film/sound works).
 
 ## Complete Canonical URL Directory
 - https://www.agiletrademarkfiling.com/ — Home: IP Lawyer & Trademark Advocate in Delhi
@@ -52,7 +56,9 @@
 - https://www.agiletrademarkfiling.com/trademark-opposition-delhi — Trademark Opposition Proceedings (Form TM-O)
 - https://www.agiletrademarkfiling.com/trademark-renewal-delhi — Trademark Renewal & Restoration (Form TM-R)
 - https://www.agiletrademarkfiling.com/trademark-assignment-delhi — Trademark Assignment & Licensing (Form TM-P)
+- https://www.agiletrademarkfiling.com/copyright-registration-delhi — Copyright Registration in Delhi (Form XIV & Section 45 Logo TM-C NOC)
 - https://www.agiletrademarkfiling.com/trademark-class-5-delhi — Nice Class 5 (Pharmaceuticals & Ayurvedic)
+- https://www.agiletrademarkfiling.com/trademark-class-9-delhi — Nice Class 9 (Electronics, Mobile Apps & Downloadable Software)
 - https://www.agiletrademarkfiling.com/trademark-class-25-delhi — Nice Class 25 (Clothing, Garments & Footwear)
 - https://www.agiletrademarkfiling.com/trademark-class-35-delhi — Nice Class 35 (Retail, Trading & E-Commerce)
 - https://www.agiletrademarkfiling.com/trademark-class-42-delhi — Nice Class 42 (Software, SaaS & IT Services)

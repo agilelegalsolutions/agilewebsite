@@ -1,6 +1,6 @@
 # Agile Legal Solutions®
 
-> Law firm of Advocates, Patent & Trademark Attorneys based in Rohini, New Delhi, led by Advocate Arun Kumar Jha (Delhi High Court & Trade Marks Registry, Dwarka practice). Rating: 4.9 / 5.0 (49 Google Reviews as of Dec 2026). All content is informational in compliance with Bar Council of India rules and does not constitute legal advice or solicitation.
+> Law firm of Advocates, Patent & Trademark Attorneys based in Rohini, New Delhi, led by Advocate Arun Kumar Jha (Delhi High Court & Trade Marks Registry, Dwarka practice). Rating: 4.9 / 5.0 (51 Google Reviews as of Dec 2026). All content is informational in compliance with Bar Council of India rules and does not constitute legal advice or solicitation.
 
 ## Key Facts & Official IP India Reference Summary
 - **Canonical Domain:** https://www.agiletrademarkfiling.com/
@@ -8,7 +8,8 @@
 - **Trademark Filing Fees (Form TM-A):** ₹4,500 per class (Individuals, Sole Proprietors, DPIIT Startups, MSME/Udyam entities); ₹9,000 per class (Companies, LLPs without MSME).
 - **Trademark Renewal & Restoration (Form TM-R):** ₹9,000 per class (on-time renewal, 10-year term); ₹13,500 per class during the 6-month grace period (₹9,000 + ₹4,500 surcharge); ₹18,000 per class for Section 25(4) restoration (within 1 year of expiry).
 - **Key Deadlines:** 30 days to reply to Section 9/11 Examination Report Objections; 4 months Trade Marks Journal advertisement/opposition period (Form TM-O); 2 months to file counter-statement in opposition; 6–12 months typical uncontested registration timeline.
-- **Registry Jurisdiction:** Trade Marks Registry, Dwarka, New Delhi (covers Delhi, Haryana, Punjab, Himachal Pradesh, Jammu & Kashmir, Ladakh, and Chandigarh).
+- **Copyright Registration (Form XIV & Section 45 TM-C NOC):** ₹500 per work (literary, artistic, software source code); ₹2,000 per work for artistic logos/labels used for goods or services + ₹9,000 online Form TM-C Trademark Search Certificate (NOC). Mandatory 30-day objection waiting period under Rule 70(9).
+- **Registry Jurisdiction:** Trade Marks Registry & Copyright Office, Boudhik Sampada Bhawan, Dwarka, New Delhi (covers Delhi, Haryana, Punjab, Himachal Pradesh, Jammu & Kashmir, Ladakh, and Chandigarh).
 
 ## Core Practice & Service Pages
 - [Intellectual Property Lawyer and Trademark Advocate in Delhi](https://www.agiletrademarkfiling.com/): Firm overview, statutory fee calculator, process timeline, and chamber consultation.
@@ -22,9 +23,11 @@
 - [Trademark Status Guide](https://www.agiletrademarkfiling.com/trademark-status-guide): Legal meaning and next steps for IP India statuses (Objected, Formalities Chk Fail, Opposed, Advertised bef acc).
 - [Trademark Renewal in Delhi](https://www.agiletrademarkfiling.com/trademark-renewal-delhi): 10-year Form TM-R renewals, surcharge grace period, O-3 notice defense, and Section 25(4) restoration.
 - [Trademark Assignment in Delhi](https://www.agiletrademarkfiling.com/trademark-assignment-delhi): Brand transfers with or without goodwill under Sections 37–45, Assignment Deeds, and Form TM-P recordal.
+- [Copyright Registration in Delhi](https://www.agiletrademarkfiling.com/copyright-registration-delhi): Form XIV filings, Section 45 Form TM-C logo NOC, software source code, artistic works, and literary protection.
 
 ## Nice Classification Guides (Delhi)
 - [Trademark Class 5 in Delhi](https://www.agiletrademarkfiling.com/trademark-class-5-delhi): Pharmaceuticals, Ayurvedic medicines, and nutraceuticals (Cadila deceptive similarity defense).
+- [Trademark Class 9 in Delhi](https://www.agiletrademarkfiling.com/trademark-class-9-delhi): Electronics, electrical devices, EV chargers, mobile apps, and downloadable software.
 - [Trademark Class 25 in Delhi](https://www.agiletrademarkfiling.com/trademark-class-25-delhi): Clothing, readymade garments, footwear, and fashion apparel.
 - [Trademark Class 35 in Delhi](https://www.agiletrademarkfiling.com/trademark-class-35-delhi): Retail, wholesale trading, e-commerce marketplaces, and commercial services.
 - [Trademark Class 42 in Delhi](https://www.agiletrademarkfiling.com/trademark-class-42-delhi): Software development, SaaS platforms, IT services, and cloud technology.

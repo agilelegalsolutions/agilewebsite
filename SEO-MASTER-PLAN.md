@@ -2,8 +2,8 @@
 **Domain:** `https://www.agiletrademarkfiling.com`  
 **Practice Heritage:** Established 2017 | Led by Advocate Arun Kumar Jha (Delhi High Court & Trade Marks Registry, Dwarka)  
 **Main Chambers:** 2nd Floor, Garg Trade Center (G3S Mall), Sector 11, Rohini, New Delhi 110085  
-**Google Business Profile (GBP):** Agile Legal Solutions - Trademark & Patent Attorney (4.9 ★★★★★ | 49 Google Reviews)  
-**Last Updated:** December 3, 2026
+**Google Business Profile (GBP):** Agile Legal Solutions - Trademark & Patent Attorney (4.9 ★★★★★ | 51 Google Reviews)  
+**Last Updated:** December 8, 2026
 
 ---
 
@@ -88,6 +88,12 @@
 * **New Page 8:** `/trademark-assignment-delhi` (Trademark assignment with/without goodwill under Sections 37–45, Form TM-P recordal, Section 42 6-month journal advertisement rule, Assignment Deed stamp duty, Registered User licensing comparison).
 * **Integration:** Added to `sitemap.xml`, `llms.txt`, `llm.txt`, `CANONICAL_PAGES`, and footer across all 22 HTML files.
 
+### Activity 10: Week 5 Content Publishing
+* **Status:** COMPLETED (Dec 8, 2026).
+* **New Page 9:** `/copyright-registration-delhi` (Copyright Act 1957 Form XIV filing, Section 45(1) Proviso & Rule 70(5) logo copyright NOC via Form TM-C under Rule 24(3), software source code under Section 2(o), Section 19 freelancer assignment/NOC, official ₹500 / ₹2,000 / ₹9,000 fee schedule, mandatory 30-day Rule 70(9) waiting period, Copyright vs Trademark vs Design comparison).
+* **New Page 10:** `/trademark-class-9-delhi` (Electronics, electrical apparatus, EV chargers, CCTV, mobile apps & downloadable software, Class 9 vs Class 42 vs Class 35 vs Class 11 matrix, Delhi NCR hubs — Nehru Place, Bhagirath Palace, Karol Bagh/Gaffar Market, Okhla/Noida/Gurugram, Amazon Brand Registry & App Store enforcement).
+* **Integration:** Added to `sitemap.xml`, `llms.txt`, `llm.txt`, `llms-full.txt`, `CANONICAL_PAGES` in `scripts/check-site.py`, contextual internal links on `/`, `/ipr-law-firm-delhi`, and `/trademark-class-42-delhi`, and footer across all 24 HTML files.
+
 ---
 
 ## 3. The 6-Week Publishing Calendar (2 Pages / Week)
@@ -110,10 +116,10 @@ To match competitor topical authority and dominate both Google Search and Genera
 │ Week 4 │ 7. /trademark-class-43-delhi     │ Restaurants, cafes & cloud kitchens across Delhi NCR   │ COMPLETED   │
 │        │ 8. /trademark-assignment-delhi   │ Brand sales, licensing, mergers & transfers (Form TM-P)│             │
 ├────────┼──────────────────────────────────┼────────────────────────────────────────────────────────┼─────────────┤
-│ Week 5 │ 9. /copyright-registration-delhi │ Logo copyright NOC (Rule 45) & artistic works          │ NEXT UP     │
+│ Week 5 │ 9. /copyright-registration-delhi │ Logo copyright NOC (Sec 45 Form TM-C) & artistic works │ COMPLETED   │
 │        │ 10. /trademark-class-9-delhi     │ Electronics, electrical devices, mobile apps           │             │
 ├────────┼──────────────────────────────────┼────────────────────────────────────────────────────────┼─────────────┤
-│ Week 6 │ 11. /trademark-rectification-delhi│ Removing dead/abandoned marks from the Register       │ Planned     │
+│ Week 6 │ 11. /trademark-rectification-delhi│ Removing dead/abandoned marks from the Register       │ NEXT UP     │
 │        │ 12. /trademark-litigation-delhi  │ Infringement, passing off, Delhi High Court IPD suits  │             │
 └────────┴──────────────────────────────────┴────────────────────────────────────────────────────────┴─────────────┘
 ```
@@ -129,7 +135,7 @@ Every page created must adhere to the standard library test suite (`scripts/chec
 4. **Meta Description:** Exactly `<= 155 characters`.
 5. **Headings:** Exactly one `<h1>` per page.
 6. **Schema (JSON-LD):**
-   * `@type: LegalService` with exact `#firm` ID, name, and `aggregateRating` (4.9 / 49 reviews).
+   * `@type: LegalService` with exact `#firm` ID, name, and `aggregateRating` (4.9 / 51 reviews).
    * `@type: BreadcrumbList`
    * `@type: FAQPage` with **100% word-for-word parity** between JSON-LD and visible HTML.
 7. **No Placeholders:** Zero leftover `[TODO`, `[CONFIRM`, `[Month Year]` strings.
