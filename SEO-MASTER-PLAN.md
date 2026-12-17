@@ -153,3 +153,53 @@ Every page created must adhere to the standard library test suite (`scripts/chec
    * Add to `CANONICAL_PAGES` in `scripts/check-site.py`.
    * Add to footer "Services" column across all HTML pages.
 
+---
+
+## 5. GEO & SEO Audit (`geo-seo-claude` Framework) & Phase 2 Growth Plan
+
+With Weeks 1–6 (all 12 planned pages, 22 canonical URLs total) completed, the site was audited on **December 17, 2026** using the 6-category **`zubair-trabzada/geo-seo-claude`** methodology (Google Search + ChatGPT, Perplexity, Gemini, and Google AI Overviews).
+
+### 5.1 Current GEO & SEO Scorecard (Baseline: Dec 17, 2026)
+
+| Category (Weight) | Observed Status | Key Gaps Identified |
+| :--- | :---: | :--- |
+| **1. AI Citability & Visibility (25%)** | **68 / 100** | Only 4/22 pages (Weeks 5–6) have `.geo-summary-box` direct-answer blocks. 6 key pages (`index.html`, `about-advocate`, `trademark-class-25-delhi`, `trademark-hearing-delhi`, `trademark-rectification-delhi`, `trademark-search-india`) lack `<table>` comparison/fee blocks. |
+| **2. Brand Authority Signals (20%)** | **45 / 100** | Strong GBP (4.9 ★ / 54 reviews), but `sameAs` in `#firm`/`#advocate` only lists Google Maps & X (`@aruntheadvisor`). Missing LinkedIn, Bar Council/directory citations, and off-page entity mentions. |
+| **3. Content Quality & E-E-A-T (20%)** | **65 / 100** | `ipr-law-firm-delhi.html` still contains 6 `<!-- VERIFY with advocate -->` comments + `"Verify on the official website"` text (lines 822–889). 20/22 pages lack an inline body link to `/about-advocate` ("Reviewed by Advocate Arun Kumar Jha"). Only 2 pages carry `dateModified` (both stale: Oct 2026). |
+| **4. Technical Foundations (15%)** | **60 / 100** | **#1 Blocker:** GitHub Pages ignores `.htaccess`, so `.html` URLs still return `HTTP 200` (Cloudflare Free Redirect Rules pending outside repo). 6 pages (`index.html`, `trademark-assignment-delhi`, `trademark-class-43-delhi`, `trademark-class-5-delhi`, `trademark-lawyer-rohini`, `trademark-renewal-delhi`) load Bootstrap JS without `defer`. |
+| **5. Structured Data (10%)** | **82 / 100** | Valid `LegalService`, `BreadcrumbList`, `FAQPage`, `SpeakableSpecification`, and `ProfilePage` (on `/about-advocate`), but missing consistent `datePublished`/`dateModified` across `WebPage` nodes and `Service`/`OfferCatalog` markup on money pages. |
+| **6. Platform Optimization (10%)** | **85 / 100** | `robots.txt` explicitly allows `OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`. `llms.txt`, `llm.txt`, `llms-full.txt` are live. Missing **IndexNow** for instant Bing / ChatGPT Search indexing. |
+
+**Estimated Composite GEO Score:** **~66 / 100** (Strong foundation; held back by GitHub Pages duplicate URLs, missing `.geo-summary-box` on top money pages, `ipr-law-firm-delhi.html` placeholders, and off-page entity signals).
+
+---
+
+### 5.2 Phase 2 Implementation Roadmap (Weeks 7–10)
+
+#### Sprint A (Week 7 — Immediate Technical & E-E-A-T Fixes — Highest ROI)
+1. **External Edge Fix (Outside Repo — Action Required by Owner):**
+   * Enable **Cloudflare Free DNS/Proxy** in front of GitHub Pages and deploy the 3 Single Redirect Rules from Section 1.1 (`/index.html` -> `/`, `*.html` -> extensionless, trailing-slash strip).
+   * In **Google Search Console**, click **URL Inspection → Request Indexing** on `/` (to refresh the new `/favicon.ico` + PNG SERP avatar) and on all Week 4–6 pages.
+2. **Clean Up `ipr-law-firm-delhi.html` E-E-A-T Blockers — COMPLETED (Dec 17, 2026):**
+   * Replaced all 6 `<!-- VERIFY with advocate -->` / `"Verify on the official website"` cells (lines 822–889) with verified statutory CGPDTM / Copyright Office / Patent Office / Design Office fees & timelines.
+   * Updated `scripts/check-site.py` to flag `VERIFY with advocate` placeholders.
+3. **Site-Wide E-E-A-T Byline, Freshness Schema & Script Defer — COMPLETED (Dec 17, 2026):**
+   * Added `"Legal Content Review: Informational guide reviewed by Advocate Arun Kumar Jha ... Last Verified: December 17, 2026"` byline bar linking to `/about-advocate` across all 20 service/guide pages.
+   * Added `datePublished` and `dateModified` (`2026-12-17`) to `WebPage` / `ProfilePage` JSON-LD across all 22 canonical pages.
+   * Added `defer` to `bootstrap.bundle.min.js` and `/js/chat-widget.js` across all canonical pages.
+
+#### Sprint B (Week 8 — AI Citability & Money-Page Retrofit)
+1. **Add `.geo-summary-box` (40–60 Word Direct-Answer Blocks)** to the top 6 revenue pages first:
+   * `/`, `/trademark-registration-delhi`, `/trademark-lawyer-delhi`, `/trademark-objection-reply`, `/trademark-lawyer-rohini`, `/trademark-search-india`.
+2. **Add Structured Comparison `<table>` Blocks** to the 6 pages currently at `0` tables (`index.html`, `about-advocate.html`, `trademark-class-25-delhi`, `trademark-hearing-delhi`, `trademark-rectification-delhi`, `trademark-search-india`).
+3. **Deploy IndexNow for Bing & ChatGPT Search:**
+   * Generate an IndexNow API key file in repo root + add a lightweight `scripts/ping-indexnow.py` (or GitHub Action on push to `main`) to submit updated URLs to `api.indexnow.org`.
+
+#### Sprint C (Weeks 9–10 — High-Intent Commercial Expansion & Off-Page Authority)
+1. **Phase 2 High-Intent Pages (2/week, targeting remaining commercial gaps):**
+   * **Week 9:** `/patent-registration-delhi` (Provisional & Complete Patent filing, Form 1/2/3/5, startup 80% fee rebate) + `/design-registration-delhi` (Industrial Design Act 2000, Form 1, packaging & product shape protection).
+   * **Week 10:** `/trademark-class-11-delhi` (LED lighting, fans, ACs, water purifiers — pairs with Class 9) + `/madrid-protocol-trademark-india` (International trademark filing via IP India as Office of Origin).
+2. **Off-Page Brand Authority (20% GEO Weight):**
+   * Create/verify **LinkedIn Company Page & Advocate Profile**, **Bar/Legal Directory profiles** (consistent NAP: `Agile Legal Solutions - Trademark & Patent Attorney`, Rohini Sector 11), and add verified URLs to `sameAs` in JSON-LD.
+   * Publish weekly **Google Business Profile Updates** linking directly to the 12 new service guides and encourage clients to mention specific services (e.g., *"trademark objection reply"*, *"Class 9 registration"*) in new Google Reviews beyond 54+.
+

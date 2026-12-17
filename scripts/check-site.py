@@ -245,8 +245,8 @@ def check_file(filename, failures):
                             if ans_sample not in visible_content:
                                 failures.append(f"[{basename}] FAQ answer snippet not in visible HTML: '{ans_sample}' (from: {q_name})")
 
-    # 10. Leftover placeholders: [CONFIRM, [TODO, [Month Year], [FILL
-    placeholder_matches = re.findall(r"\[(?:CONFIRM|TODO|Month Year|FILL)[^\]]*\]", content, re.IGNORECASE)
+    # 10. Leftover placeholders: [CONFIRM, [TODO, [Month Year], [FILL, VERIFY with advocate
+    placeholder_matches = re.findall(r"\[(?:CONFIRM|TODO|Month Year|FILL)[^\]]*\]|VERIFY with advocate", content, re.IGNORECASE)
     if placeholder_matches:
         failures.append(f"[{basename}] Leftover placeholders found: {placeholder_matches}")
 
