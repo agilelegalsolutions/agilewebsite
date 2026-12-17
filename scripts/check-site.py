@@ -50,6 +50,8 @@ CANONICAL_PAGES = {
     "trademark-assignment-delhi.html": "/trademark-assignment-delhi",
     "copyright-registration-delhi.html": "/copyright-registration-delhi",
     "trademark-class-9-delhi.html": "/trademark-class-9-delhi",
+    "trademark-rectification-delhi.html": "/trademark-rectification-delhi",
+    "trademark-litigation-delhi.html": "/trademark-litigation-delhi",
 }
 
 NOINDEX_PAGES = {

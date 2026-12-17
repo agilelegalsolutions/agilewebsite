@@ -2,8 +2,8 @@
 **Domain:** `https://www.agiletrademarkfiling.com`  
 **Practice Heritage:** Established 2017 | Led by Advocate Arun Kumar Jha (Delhi High Court & Trade Marks Registry, Dwarka)  
 **Main Chambers:** 2nd Floor, Garg Trade Center (G3S Mall), Sector 11, Rohini, New Delhi 110085  
-**Google Business Profile (GBP):** Agile Legal Solutions - Trademark & Patent Attorney (4.9 ★★★★★ | 51 Google Reviews)  
-**Last Updated:** December 8, 2026
+**Google Business Profile (GBP):** Agile Legal Solutions - Trademark & Patent Attorney (4.9 ★★★★★ | 54 Google Reviews)  
+**Last Updated:** December 17, 2026
 
 ---
 
@@ -94,6 +94,14 @@
 * **New Page 10:** `/trademark-class-9-delhi` (Electronics, electrical apparatus, EV chargers, CCTV, mobile apps & downloadable software, Class 9 vs Class 42 vs Class 35 vs Class 11 matrix, Delhi NCR hubs — Nehru Place, Bhagirath Palace, Karol Bagh/Gaffar Market, Okhla/Noida/Gurugram, Amazon Brand Registry & App Store enforcement).
 * **Integration:** Added to `sitemap.xml`, `llms.txt`, `llm.txt`, `llms-full.txt`, `CANONICAL_PAGES` in `scripts/check-site.py`, contextual internal links on `/`, `/ipr-law-firm-delhi`, and `/trademark-class-42-delhi`, and footer across all 24 HTML files.
 
+### Activity 11: Week 6 Content Publishing, Review Sync (54) & SERP Favicon Fix
+* **Status:** COMPLETED (Dec 17, 2026).
+* **New Page 11:** `/trademark-rectification-delhi` (Sections 47 & 57 cancellation/removal for 5-year non-use or bad-faith registration, Form TM-O Rs 2,700 fee, "person aggrieved" locus standi, Dwarka Registry & Delhi High Court IPD jurisdiction, Section 124 invalidity plea).
+* **New Page 12:** `/trademark-litigation-delhi` (Section 29 infringement vs Section 27(2) passing off, Delhi Commercial Courts & High Court IPD jurisdiction under Section 134(2), Order XXXIX Rules 1 & 2 ex-parte injunctions, Local Commissioner Anton Piller raids, John Doe orders, Section 12A mediation exception, Sections 103–104 criminal raids).
+* **Google SERP Favicon Fix:** Generated `/favicon.ico` (16/32/48), `/images/favicon-48x48.png`, `/images/favicon-96x96.png`, `/images/favicon-192x192.png`, and `/images/apple-touch-icon.png` (180x180) from `/favicon.svg` and updated `<head>` icon tags across all 26 HTML files.
+* **GBP Review Sync:** Updated `reviewCount` and visible trust badges from 51 to **54** (4.9 ★) across all 26 HTML files, `llms.txt`, `llm.txt`, `llms-full.txt`, `js/chat-widget.js`, and `cloud-function/index.js`.
+* **Integration:** Added both pages to `sitemap.xml`, `llms.txt`, `llm.txt`, `llms-full.txt`, `CANONICAL_PAGES`, homepage IP Litigation card, and footer across all 26 HTML files.
+
 ---
 
 ## 3. The 6-Week Publishing Calendar (2 Pages / Week)
@@ -119,8 +127,8 @@ To match competitor topical authority and dominate both Google Search and Genera
 │ Week 5 │ 9. /copyright-registration-delhi │ Logo copyright NOC (Sec 45 Form TM-C) & artistic works │ COMPLETED   │
 │        │ 10. /trademark-class-9-delhi     │ Electronics, electrical devices, mobile apps           │             │
 ├────────┼──────────────────────────────────┼────────────────────────────────────────────────────────┼─────────────┤
-│ Week 6 │ 11. /trademark-rectification-delhi│ Removing dead/abandoned marks from the Register       │ NEXT UP     │
-│        │ 12. /trademark-litigation-delhi  │ Infringement, passing off, Delhi High Court IPD suits  │             │
+│ Week 6 │ 11. /trademark-rectification-delhi│ Removing dead/abandoned marks from the Register       │ COMPLETED   │
+│        │ 12. /trademark-litigation-delhi  │ Infringement, passing off, Delhi High Court IPD suits  │ COMPLETED   │
 └────────┴──────────────────────────────────┴────────────────────────────────────────────────────────┴─────────────┘
 ```
 
@@ -135,7 +143,7 @@ Every page created must adhere to the standard library test suite (`scripts/chec
 4. **Meta Description:** Exactly `<= 155 characters`.
 5. **Headings:** Exactly one `<h1>` per page.
 6. **Schema (JSON-LD):**
-   * `@type: LegalService` with exact `#firm` ID, name, and `aggregateRating` (4.9 / 51 reviews).
+   * `@type: LegalService` with exact `#firm` ID, name, and `aggregateRating` (4.9 / 54 reviews).
    * `@type: BreadcrumbList`
    * `@type: FAQPage` with **100% word-for-word parity** between JSON-LD and visible HTML.
 7. **No Placeholders:** Zero leftover `[TODO`, `[CONFIRM`, `[Month Year]` strings.
